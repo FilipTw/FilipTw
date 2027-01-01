@@ -21,7 +21,7 @@
 
 <br /><br />
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FilipTw/FilipTw/main/assets/activity-dark.svg?v=6183aad3" /><img src="https://raw.githubusercontent.com/FilipTw/FilipTw/main/assets/activity-light.svg?v=6183aad3" width="100%" alt="Activity. 675 contributions in the last year." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FilipTw/FilipTw/main/assets/activity-dark.svg?v=604e910d" /><img src="https://raw.githubusercontent.com/FilipTw/FilipTw/main/assets/activity-light.svg?v=604e910d" width="100%" alt="Activity. 675 contributions in the last year." /></picture>
 
 <br /><br />
 
@@ -33,4 +33,4 @@
 
 <br /><br />
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FilipTw/FilipTw/main/assets/colophon-dark.svg?v=9919e0c6" /><img src="https://raw.githubusercontent.com/FilipTw/FilipTw/main/assets/colophon-light.svg?v=9919e0c6" width="100%" alt="Filip, 2026" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FilipTw/FilipTw/main/assets/colophon-dark.svg?v=e2b3eb5a" /><img src="https://raw.githubusercontent.com/FilipTw/FilipTw/main/assets/colophon-light.svg?v=e2b3eb5a" width="100%" alt="Filip, 2027" /></picture>
